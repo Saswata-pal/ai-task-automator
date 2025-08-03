@@ -1,0 +1,21 @@
+[theme]
+base = "dark"  # Ensures dark mode works
+primaryColor = "#4B8BBE"
+backgroundColor = "#361234"
+secondaryBackgroundColor = "#47214A"
+textColor = "#FFFFFF"
+font = "sans serif"
+
+# Optional typography enhancements
+baseFontWeight = 500
+codeFontWeight = 450
+headingFontSizes = [32, 24, 20]
+headingFontWeights = [700, 600, 500]
+
+# Chart colors
+chartCategoricalColors = ["#4B8BBE", "#FFB703", "#90BE6D"]
+chartSequentialColors = ["#D0F0F7", "#80DEEA", "#26C6DA"]
+dataframeHeaderBackgroundColor = "#59245E"
+
+# Links and look
+linkUnderline = false
