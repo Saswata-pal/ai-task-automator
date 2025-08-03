@@ -3,5 +3,4 @@ python-dotenv
 streamlit
 openai
 python-pptx
-requests
 python-dotenv
